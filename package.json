@@ -1,0 +1,29 @@
+{
+  "name": "tan700",
+  "version": "1.0.0",
+  "description": "<!--\r **Tan700/Tan700** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.",
+  "main": "index.js",
+  "scripts": {
+    "fetch:github": "node profile/fetch-github.mjs",
+    "render": "node profile/render.mjs",
+    "validate": "node profile/validate.mjs",
+    "test": "node profile/validate.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Tan700/Tan700.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Tan700/Tan700/issues"
+  },
+  "homepage": "https://github.com/Tan700/Tan700#readme",
+  "dependencies": {
+    "sharp": "0.35.6",
+    "simple-icons": "16.41.0",
+    "subset-font": "2.10.0"
+  }
+}

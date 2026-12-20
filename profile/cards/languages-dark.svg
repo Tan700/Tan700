@@ -1,0 +1,312 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="480" viewBox="0 0 1280 480" role="img" aria-labelledby="title description">
+<title id="title">Programming languages card</title>
+<desc id="description">Programming languages card card in dark theme.</desc>
+<style>
+
+  .anim { transform-box: fill-box; transform-origin: center; }
+  @media (prefers-reduced-motion: reduce) {
+    .anim, .sweep-bar { animation: none !important; opacity: 1 !important; transform: none !important; stroke-dashoffset: 0 !important; }
+    .sweep-bar { opacity: 0 !important; }
+  }
+  @keyframes lg-0 {
+    0%, 1.00% { opacity: 0; transform: scale(0.3); }
+    5.50%, 85.45% { opacity: 1; transform: scale(1); }
+    92.45%, 100% { opacity: 0; transform: scale(0.3); }
+  }
+  .lg-0 { animation: lg-0 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+  @keyframes lg-1 {
+    0%, 1.95% { opacity: 0; transform: scale(0.3); }
+    6.45%, 84.90% { opacity: 1; transform: scale(1); }
+    91.90%, 100% { opacity: 0; transform: scale(0.3); }
+  }
+  .lg-1 { animation: lg-1 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+  @keyframes lg-2 {
+    0%, 2.90% { opacity: 0; transform: scale(0.3); }
+    7.40%, 84.35% { opacity: 1; transform: scale(1); }
+    91.35%, 100% { opacity: 0; transform: scale(0.3); }
+  }
+  .lg-2 { animation: lg-2 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+  @keyframes lg-3 {
+    0%, 3.85% { opacity: 0; transform: scale(0.3); }
+    8.35%, 83.80% { opacity: 1; transform: scale(1); }
+    90.80%, 100% { opacity: 0; transform: scale(0.3); }
+  }
+  .lg-3 { animation: lg-3 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+  @keyframes lg-4 {
+    0%, 4.80% { opacity: 0; transform: scale(0.3); }
+    9.30%, 83.25% { opacity: 1; transform: scale(1); }
+    90.25%, 100% { opacity: 0; transform: scale(0.3); }
+  }
+  .lg-4 { animation: lg-4 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+  @keyframes lg-5 {
+    0%, 5.75% { opacity: 0; transform: scale(0.3); }
+    10.25%, 82.70% { opacity: 1; transform: scale(1); }
+    89.70%, 100% { opacity: 0; transform: scale(0.3); }
+  }
+  .lg-5 { animation: lg-5 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+  @keyframes lg-6 {
+    0%, 6.70% { opacity: 0; transform: scale(0.3); }
+    11.20%, 82.15% { opacity: 1; transform: scale(1); }
+    89.15%, 100% { opacity: 0; transform: scale(0.3); }
+  }
+  .lg-6 { animation: lg-6 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+  @keyframes lg-7 {
+    0%, 7.65% { opacity: 0; transform: scale(0.3); }
+    12.15%, 81.60% { opacity: 1; transform: scale(1); }
+    88.60%, 100% { opacity: 0; transform: scale(0.3); }
+  }
+  .lg-7 { animation: lg-7 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+  @keyframes lg-8 {
+    0%, 8.60% { opacity: 0; transform: scale(0.3); }
+    13.10%, 81.05% { opacity: 1; transform: scale(1); }
+    88.05%, 100% { opacity: 0; transform: scale(0.3); }
+  }
+  .lg-8 { animation: lg-8 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+  @keyframes lg-9 {
+    0%, 9.55% { opacity: 0; transform: scale(0.3); }
+    14.05%, 80.50% { opacity: 1; transform: scale(1); }
+    87.50%, 100% { opacity: 0; transform: scale(0.3); }
+  }
+  .lg-9 { animation: lg-9 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+  @keyframes lg-10 {
+    0%, 10.50% { opacity: 0; transform: scale(0.3); }
+    15.00%, 79.95% { opacity: 1; transform: scale(1); }
+    86.95%, 100% { opacity: 0; transform: scale(0.3); }
+  }
+  .lg-10 { animation: lg-10 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+  @keyframes lg-11 {
+    0%, 11.45% { opacity: 0; transform: scale(0.3); }
+    15.95%, 79.40% { opacity: 1; transform: scale(1); }
+    86.40%, 100% { opacity: 0; transform: scale(0.3); }
+  }
+  .lg-11 { animation: lg-11 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+  @keyframes lg-12 {
+    0%, 12.40% { opacity: 0; transform: scale(0.3); }
+    16.90%, 78.85% { opacity: 1; transform: scale(1); }
+    85.85%, 100% { opacity: 0; transform: scale(0.3); }
+  }
+  .lg-12 { animation: lg-12 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+  @keyframes lg-13 {
+    0%, 13.35% { opacity: 0; transform: scale(0.3); }
+    17.85%, 78.30% { opacity: 1; transform: scale(1); }
+    85.30%, 100% { opacity: 0; transform: scale(0.3); }
+  }
+  .lg-13 { animation: lg-13 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+  @keyframes lg-14 {
+    0%, 14.30% { opacity: 0; transform: scale(0.3); }
+    18.80%, 77.75% { opacity: 1; transform: scale(1); }
+    84.75%, 100% { opacity: 0; transform: scale(0.3); }
+  }
+  .lg-14 { animation: lg-14 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+  @keyframes lg-15 {
+    0%, 15.25% { opacity: 0; transform: scale(0.3); }
+    19.75%, 77.20% { opacity: 1; transform: scale(1); }
+    84.20%, 100% { opacity: 0; transform: scale(0.3); }
+  }
+  .lg-15 { animation: lg-15 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+  @keyframes lg-16 {
+    0%, 16.20% { opacity: 0; transform: scale(0.3); }
+    20.70%, 76.65% { opacity: 1; transform: scale(1); }
+    83.65%, 100% { opacity: 0; transform: scale(0.3); }
+  }
+  .lg-16 { animation: lg-16 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+  @keyframes lg-17 {
+    0%, 17.15% { opacity: 0; transform: scale(0.3); }
+    21.65%, 76.10% { opacity: 1; transform: scale(1); }
+    83.10%, 100% { opacity: 0; transform: scale(0.3); }
+  }
+  .lg-17 { animation: lg-17 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+  @keyframes lg-18 {
+    0%, 18.10% { opacity: 0; transform: scale(0.3); }
+    22.60%, 75.55% { opacity: 1; transform: scale(1); }
+    82.55%, 100% { opacity: 0; transform: scale(0.3); }
+  }
+  .lg-18 { animation: lg-18 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+  @keyframes lg-19 {
+    0%, 19.05% { opacity: 0; transform: scale(0.3); }
+    23.55%, 75.00% { opacity: 1; transform: scale(1); }
+    82.00%, 100% { opacity: 0; transform: scale(0.3); }
+  }
+  .lg-19 { animation: lg-19 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+  @keyframes lgl-0 {
+    0%, 8.0% { opacity: 0; transform: translateX(10px); }
+    13.0%, 81.5% { opacity: 1; transform: translateX(0); }
+    89.5%, 100% { opacity: 0; transform: translateX(6px); }
+  }
+  .lgl-0 { animation: lgl-0 12s ease-out infinite; }
+  @keyframes lgl-1 {
+    0%, 9.8% { opacity: 0; transform: translateX(10px); }
+    14.8%, 80.4% { opacity: 1; transform: translateX(0); }
+    88.4%, 100% { opacity: 0; transform: translateX(6px); }
+  }
+  .lgl-1 { animation: lgl-1 12s ease-out infinite; }
+  @keyframes lgl-2 {
+    0%, 11.6% { opacity: 0; transform: translateX(10px); }
+    16.6%, 79.3% { opacity: 1; transform: translateX(0); }
+    87.3%, 100% { opacity: 0; transform: translateX(6px); }
+  }
+  .lgl-2 { animation: lgl-2 12s ease-out infinite; }
+  @keyframes lgl-3 {
+    0%, 13.4% { opacity: 0; transform: translateX(10px); }
+    18.4%, 78.2% { opacity: 1; transform: translateX(0); }
+    86.2%, 100% { opacity: 0; transform: translateX(6px); }
+  }
+  .lgl-3 { animation: lgl-3 12s ease-out infinite; }
+  @keyframes lgl-4 {
+    0%, 15.2% { opacity: 0; transform: translateX(10px); }
+    20.2%, 77.1% { opacity: 1; transform: translateX(0); }
+    85.1%, 100% { opacity: 0; transform: translateX(6px); }
+  }
+  .lgl-4 { animation: lgl-4 12s ease-out infinite; }
+  @keyframes lgl-5 {
+    0%, 17.0% { opacity: 0; transform: translateX(10px); }
+    22.0%, 76.0% { opacity: 1; transform: translateX(0); }
+    84.0%, 100% { opacity: 0; transform: translateX(6px); }
+  }
+  .lgl-5 { animation: lgl-5 12s ease-out infinite; }
+</style>
+<rect width="1280" height="480" rx="24" fill="#101A14"/>
+<rect x="20" y="22" width="1240" height="444" rx="18" fill="#080E0A" opacity="0.45"/>
+<rect x="18" y="18" width="1244" height="444" rx="18" fill="#1C2B20" stroke="#285B3A" stroke-width="1.5"/>
+<g font-family="Inter, Segoe UI, -apple-system, BlinkMacSystemFont, Arial, sans-serif" fill="#E8F5EB">
+<text x="58" y="74" fill="#69D98A" font-size="26" font-weight="700" letter-spacing="0.4">PROGRAMMING LANGUAGES</text>
+<text x="58" y="100" fill="#A7B8AA" font-size="13.5" font-weight="400" >LIVE DATA · 10 public repos · each square represents 1%</text>
+<rect x="78" y="126" width="331" height="323" rx="14" fill="#101A14" stroke="#285B3A" stroke-width="1.25"/>
+<rect class="anim lg-0" x="96" y="140" width="25" height="25" rx="5" fill="#37864E"/>
+<rect class="anim lg-0" x="126" y="140" width="25" height="25" rx="5" fill="#37864E"/>
+<rect class="anim lg-0" x="156" y="140" width="25" height="25" rx="5" fill="#37864E"/>
+<rect class="anim lg-0" x="186" y="140" width="25" height="25" rx="5" fill="#37864E"/>
+<rect class="anim lg-0" x="216" y="140" width="25" height="25" rx="5" fill="#37864E"/>
+<rect class="anim lg-1" x="246" y="140" width="25" height="25" rx="5" fill="#37864E"/>
+<rect class="anim lg-1" x="276" y="140" width="25" height="25" rx="5" fill="#37864E"/>
+<rect class="anim lg-1" x="306" y="140" width="25" height="25" rx="5" fill="#37864E"/>
+<rect class="anim lg-1" x="336" y="140" width="25" height="25" rx="5" fill="#37864E"/>
+<rect class="anim lg-1" x="366" y="140" width="25" height="25" rx="5" fill="#37864E"/>
+<rect class="anim lg-2" x="96" y="170" width="25" height="25" rx="5" fill="#37864E"/>
+<rect class="anim lg-2" x="126" y="170" width="25" height="25" rx="5" fill="#37864E"/>
+<rect class="anim lg-2" x="156" y="170" width="25" height="25" rx="5" fill="#37864E"/>
+<rect class="anim lg-2" x="186" y="170" width="25" height="25" rx="5" fill="#37864E"/>
+<rect class="anim lg-2" x="216" y="170" width="25" height="25" rx="5" fill="#37864E"/>
+<rect class="anim lg-3" x="246" y="170" width="25" height="25" rx="5" fill="#37864E"/>
+<rect class="anim lg-3" x="276" y="170" width="25" height="25" rx="5" fill="#37864E"/>
+<rect class="anim lg-3" x="306" y="170" width="25" height="25" rx="5" fill="#37864E"/>
+<rect class="anim lg-3" x="336" y="170" width="25" height="25" rx="5" fill="#37864E"/>
+<rect class="anim lg-3" x="366" y="170" width="25" height="25" rx="5" fill="#37864E"/>
+<rect class="anim lg-4" x="96" y="200" width="25" height="25" rx="5" fill="#37864E"/>
+<rect class="anim lg-4" x="126" y="200" width="25" height="25" rx="5" fill="#37864E"/>
+<rect class="anim lg-4" x="156" y="200" width="25" height="25" rx="5" fill="#37864E"/>
+<rect class="anim lg-4" x="186" y="200" width="25" height="25" rx="5" fill="#37864E"/>
+<rect class="anim lg-4" x="216" y="200" width="25" height="25" rx="5" fill="#37864E"/>
+<rect class="anim lg-5" x="246" y="200" width="25" height="25" rx="5" fill="#37864E"/>
+<rect class="anim lg-5" x="276" y="200" width="25" height="25" rx="5" fill="#37864E"/>
+<rect class="anim lg-5" x="306" y="200" width="25" height="25" rx="5" fill="#37864E"/>
+<rect class="anim lg-5" x="336" y="200" width="25" height="25" rx="5" fill="#37864E"/>
+<rect class="anim lg-5" x="366" y="200" width="25" height="25" rx="5" fill="#37864E"/>
+<rect class="anim lg-6" x="96" y="230" width="25" height="25" rx="5" fill="#37864E"/>
+<rect class="anim lg-6" x="126" y="230" width="25" height="25" rx="5" fill="#37864E"/>
+<rect class="anim lg-6" x="156" y="230" width="25" height="25" rx="5" fill="#37864E"/>
+<rect class="anim lg-6" x="186" y="230" width="25" height="25" rx="5" fill="#37864E"/>
+<rect class="anim lg-6" x="216" y="230" width="25" height="25" rx="5" fill="#37864E"/>
+<rect class="anim lg-7" x="246" y="230" width="25" height="25" rx="5" fill="#37864E"/>
+<rect class="anim lg-7" x="276" y="230" width="25" height="25" rx="5" fill="#37864E"/>
+<rect class="anim lg-7" x="306" y="230" width="25" height="25" rx="5" fill="#37864E"/>
+<rect class="anim lg-7" x="336" y="230" width="25" height="25" rx="5" fill="#37864E"/>
+<rect class="anim lg-7" x="366" y="230" width="25" height="25" rx="5" fill="#37864E"/>
+<rect class="anim lg-8" x="96" y="260" width="25" height="25" rx="5" fill="#37864E"/>
+<rect class="anim lg-8" x="126" y="260" width="25" height="25" rx="5" fill="#37864E"/>
+<rect class="anim lg-8" x="156" y="260" width="25" height="25" rx="5" fill="#37864E"/>
+<rect class="anim lg-8" x="186" y="260" width="25" height="25" rx="5" fill="#37864E"/>
+<rect class="anim lg-8" x="216" y="260" width="25" height="25" rx="5" fill="#37864E"/>
+<rect class="anim lg-9" x="246" y="260" width="25" height="25" rx="5" fill="#37864E"/>
+<rect class="anim lg-9" x="276" y="260" width="25" height="25" rx="5" fill="#37864E"/>
+<rect class="anim lg-9" x="306" y="260" width="25" height="25" rx="5" fill="#37864E"/>
+<rect class="anim lg-9" x="336" y="260" width="25" height="25" rx="5" fill="#37864E"/>
+<rect class="anim lg-9" x="366" y="260" width="25" height="25" rx="5" fill="#37864E"/>
+<rect class="anim lg-10" x="96" y="290" width="25" height="25" rx="5" fill="#37864E"/>
+<rect class="anim lg-10" x="126" y="290" width="25" height="25" rx="5" fill="#37864E"/>
+<rect class="anim lg-10" x="156" y="290" width="25" height="25" rx="5" fill="#37864E"/>
+<rect class="anim lg-10" x="186" y="290" width="25" height="25" rx="5" fill="#37864E"/>
+<rect class="anim lg-10" x="216" y="290" width="25" height="25" rx="5" fill="#37864E"/>
+<rect class="anim lg-11" x="246" y="290" width="25" height="25" rx="5" fill="#2D7042"/>
+<rect class="anim lg-11" x="276" y="290" width="25" height="25" rx="5" fill="#2D7042"/>
+<rect class="anim lg-11" x="306" y="290" width="25" height="25" rx="5" fill="#2D7042"/>
+<rect class="anim lg-11" x="336" y="290" width="25" height="25" rx="5" fill="#2D7042"/>
+<rect class="anim lg-11" x="366" y="290" width="25" height="25" rx="5" fill="#2D7042"/>
+<rect class="anim lg-12" x="96" y="320" width="25" height="25" rx="5" fill="#2D7042"/>
+<rect class="anim lg-12" x="126" y="320" width="25" height="25" rx="5" fill="#2D7042"/>
+<rect class="anim lg-12" x="156" y="320" width="25" height="25" rx="5" fill="#2D7042"/>
+<rect class="anim lg-12" x="186" y="320" width="25" height="25" rx="5" fill="#2D7042"/>
+<rect class="anim lg-12" x="216" y="320" width="25" height="25" rx="5" fill="#2D7042"/>
+<rect class="anim lg-13" x="246" y="320" width="25" height="25" rx="5" fill="#2D7042"/>
+<rect class="anim lg-13" x="276" y="320" width="25" height="25" rx="5" fill="#2D7042"/>
+<rect class="anim lg-13" x="306" y="320" width="25" height="25" rx="5" fill="#2D7042"/>
+<rect class="anim lg-13" x="336" y="320" width="25" height="25" rx="5" fill="#2D7042"/>
+<rect class="anim lg-13" x="366" y="320" width="25" height="25" rx="5" fill="#2D7042"/>
+<rect class="anim lg-14" x="96" y="350" width="25" height="25" rx="5" fill="#2D7042"/>
+<rect class="anim lg-14" x="126" y="350" width="25" height="25" rx="5" fill="#2D7042"/>
+<rect class="anim lg-14" x="156" y="350" width="25" height="25" rx="5" fill="#2D7042"/>
+<rect class="anim lg-14" x="186" y="350" width="25" height="25" rx="5" fill="#2D7042"/>
+<rect class="anim lg-14" x="216" y="350" width="25" height="25" rx="5" fill="#2D7042"/>
+<rect class="anim lg-15" x="246" y="350" width="25" height="25" rx="5" fill="#2D7042"/>
+<rect class="anim lg-15" x="276" y="350" width="25" height="25" rx="5" fill="#2D7042"/>
+<rect class="anim lg-15" x="306" y="350" width="25" height="25" rx="5" fill="#2D7042"/>
+<rect class="anim lg-15" x="336" y="350" width="25" height="25" rx="5" fill="#2D7042"/>
+<rect class="anim lg-15" x="366" y="350" width="25" height="25" rx="5" fill="#2D7042"/>
+<rect class="anim lg-16" x="96" y="380" width="25" height="25" rx="5" fill="#2D7042"/>
+<rect class="anim lg-16" x="126" y="380" width="25" height="25" rx="5" fill="#2D7042"/>
+<rect class="anim lg-16" x="156" y="380" width="25" height="25" rx="5" fill="#2D7042"/>
+<rect class="anim lg-16" x="186" y="380" width="25" height="25" rx="5" fill="#2D7042"/>
+<rect class="anim lg-16" x="216" y="380" width="25" height="25" rx="5" fill="#255A35"/>
+<rect class="anim lg-17" x="246" y="380" width="25" height="25" rx="5" fill="#255A35"/>
+<rect class="anim lg-17" x="276" y="380" width="25" height="25" rx="5" fill="#255A35"/>
+<rect class="anim lg-17" x="306" y="380" width="25" height="25" rx="5" fill="#255A35"/>
+<rect class="anim lg-17" x="336" y="380" width="25" height="25" rx="5" fill="#255A35"/>
+<rect class="anim lg-17" x="366" y="380" width="25" height="25" rx="5" fill="#255A35"/>
+<rect class="anim lg-18" x="96" y="410" width="25" height="25" rx="5" fill="#255A35"/>
+<rect class="anim lg-18" x="126" y="410" width="25" height="25" rx="5" fill="#255A35"/>
+<rect class="anim lg-18" x="156" y="410" width="25" height="25" rx="5" fill="#255A35"/>
+<rect class="anim lg-18" x="186" y="410" width="25" height="25" rx="5" fill="#255A35"/>
+<rect class="anim lg-18" x="216" y="410" width="25" height="25" rx="5" fill="#255A35"/>
+<rect class="anim lg-19" x="246" y="410" width="25" height="25" rx="5" fill="#255A35"/>
+<rect class="anim lg-19" x="276" y="410" width="25" height="25" rx="5" fill="#255A35"/>
+<rect class="anim lg-19" x="306" y="410" width="25" height="25" rx="5" fill="#255A35"/>
+<rect class="anim lg-19" x="336" y="410" width="25" height="25" rx="5" fill="#255A35"/>
+<rect class="anim lg-19" x="366" y="410" width="25" height="25" rx="5" fill="#255A35"/>
+<g class="anim lgl-0">
+<rect x="478" y="146" width="336" height="48" rx="10" fill="#101A14" stroke="#285B3A" stroke-width="1"/>
+<rect x="492" y="161" width="18" height="18" rx="4" fill="#37864E"/>
+<text x="522" y="176" fill="#E8F5EB" font-size="15.5" font-weight="600" >TypeScript</text>
+<text x="798" y="176" fill="#69D98A" font-size="15" font-weight="700" text-anchor="end" font-family="Cascadia Code, Consolas, Liberation Mono, Menlo, monospace">55%</text>
+</g>
+<g class="anim lgl-1">
+<rect x="834" y="146" width="336" height="48" rx="10" fill="#101A14" stroke="#285B3A" stroke-width="1"/>
+<rect x="848" y="161" width="18" height="18" rx="4" fill="#2D7042"/>
+<text x="878" y="176" fill="#E8F5EB" font-size="15.5" font-weight="600" >JavaScript</text>
+<text x="1154" y="176" fill="#69D98A" font-size="15" font-weight="700" text-anchor="end" font-family="Cascadia Code, Consolas, Liberation Mono, Menlo, monospace">29%</text>
+</g>
+<g class="anim lgl-2">
+<rect x="478" y="212" width="336" height="48" rx="10" fill="#101A14" stroke="#285B3A" stroke-width="1"/>
+<rect x="492" y="227" width="18" height="18" rx="4" fill="#255A35"/>
+<text x="522" y="242" fill="#E8F5EB" font-size="15.5" font-weight="600" >HTML</text>
+<text x="798" y="242" fill="#69D98A" font-size="15" font-weight="700" text-anchor="end" font-family="Cascadia Code, Consolas, Liberation Mono, Menlo, monospace">7%</text>
+</g>
+<g class="anim lgl-3">
+<rect x="834" y="212" width="336" height="48" rx="10" fill="#101A14" stroke="#285B3A" stroke-width="1"/>
+<rect x="848" y="227" width="18" height="18" rx="4" fill="#255A35"/>
+<text x="878" y="242" fill="#E8F5EB" font-size="15.5" font-weight="600" >Python</text>
+<text x="1154" y="242" fill="#69D98A" font-size="15" font-weight="700" text-anchor="end" font-family="Cascadia Code, Consolas, Liberation Mono, Menlo, monospace">5%</text>
+</g>
+<g class="anim lgl-4">
+<rect x="478" y="278" width="336" height="48" rx="10" fill="#101A14" stroke="#285B3A" stroke-width="1"/>
+<rect x="492" y="293" width="18" height="18" rx="4" fill="#255A35"/>
+<text x="522" y="308" fill="#E8F5EB" font-size="15.5" font-weight="600" >CSS</text>
+<text x="798" y="308" fill="#69D98A" font-size="15" font-weight="700" text-anchor="end" font-family="Cascadia Code, Consolas, Liberation Mono, Menlo, monospace">3%</text>
+</g>
+<g class="anim lgl-5">
+<rect x="834" y="278" width="336" height="48" rx="10" fill="#101A14" stroke="#285B3A" stroke-width="1"/>
+<rect x="848" y="293" width="18" height="18" rx="4" fill="#255A35"/>
+<text x="878" y="308" fill="#E8F5EB" font-size="15.5" font-weight="600" >RouterOS Script</text>
+<text x="1154" y="308" fill="#69D98A" font-size="15" font-weight="700" text-anchor="end" font-family="Cascadia Code, Consolas, Liberation Mono, Menlo, monospace">1%</text>
+</g>
+<text x="244" y="456" fill="#A7B8AA" font-size="12" font-weight="500" text-anchor="middle" font-family="Cascadia Code, Consolas, Liberation Mono, Menlo, monospace">100 squares · percentages total 100%</text></g>
+</svg>

@@ -1,0 +1,103 @@
+{
+  "personal": {
+    "username": "Tan700",
+    "name": "Tanmay",
+    "role": "Full Stack Developer",
+    "location": "Pune, India",
+    "avatar": "profile/avatar.jpeg",
+    "currentFocus": "Backend Development",
+    "learning": [
+      "Java",
+      "DSA",
+      "Spring Boot",
+      "AWS",
+      "System Design"
+    ],
+    "interests": [
+      "Cloud Computing",
+      "AI",
+      "Software Engineering"
+    ]
+  },
+  "techStack": [
+    "Java",
+    "JavaScript",
+    "Python",
+    "C",
+    "React Native",
+    "Node.js",
+    "Express.js",
+    "Spring Boot",
+    "MySQL",
+    "MongoDB",
+    "PostgreSQL",
+    "Supabase",
+    "AWS",
+    "Git",
+    "GitHub",
+    "Docker"
+  ],
+  "projects": [
+    {
+      "name": "AgriSense AI",
+      "description": "AI-powered agriculture and crop disease intelligence mobile application.",
+      "tags": [
+        "AI",
+        "React Native",
+        "Supabase"
+      ],
+      "repoUrl": "https://github.com/Tan700/PLACEHOLDER_AGRISENSE_AI_REPO"
+    },
+    {
+      "name": "Waste Setu",
+      "description": "Circular economy marketplace connecting waste generators, collectors and recyclers.",
+      "tags": [
+        "Node.js",
+        "Marketplace",
+        "Sustainability"
+      ],
+      "repoUrl": "https://github.com/Tan700/PLACEHOLDER_WASTE_SETU_REPO"
+    },
+    {
+      "name": "API Guardian",
+      "description": "API monitoring and security management project.",
+      "tags": [
+        "Node.js",
+        "Express",
+        "MySQL"
+      ],
+      "repoUrl": "https://github.com/Tan700/PLACEHOLDER_API_GUARDIAN_REPO"
+    },
+    {
+      "name": "PLACEHOLDER_PROJECT_4_NAME",
+      "description": "PLACEHOLDER_PROJECT_4_DESCRIPTION",
+      "tags": [
+        "PLACEHOLDER_TAG_1",
+        "PLACEHOLDER_TAG_2"
+      ],
+      "repoUrl": "https://github.com/Tan700/PLACEHOLDER_PROJECT_4_REPO"
+    }
+  ],
+  "socialLinks": {
+    "github": "https://github.com/Tan700",
+    "linkedin": "PLACEHOLDER_LINKEDIN_URL",
+    "instagram": "PLACEHOLDER_INSTAGRAM_URL",
+    "email": "PLACEHOLDER_EMAIL_ADDRESS"
+  },
+  "themes": {
+    "dark": {
+      "background": "#101A14",
+      "card": "#1C2B20",
+      "border": "#285B3A",
+      "primary": "#37A65A",
+      "highlight": "#69D98A"
+    },
+    "light": {
+      "background": "#F2F8F3",
+      "card": "#FFFFFF",
+      "border": "#D8EBDD",
+      "primary": "#237A3C",
+      "highlight": "#55A96B"
+    }
+  }
+}

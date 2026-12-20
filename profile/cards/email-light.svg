@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="250" viewBox="0 0 1280 250" role="img" aria-labelledby="title description">
+<title id="title">Email social card</title>
+<desc id="description">Email social card card in light theme.</desc>
+<style>
+
+  .anim { transform-box: fill-box; transform-origin: center; }
+  @media (prefers-reduced-motion: reduce) {
+    .anim, .sweep-bar { animation: none !important; opacity: 1 !important; transform: none !important; stroke-dashoffset: 0 !important; }
+    .sweep-bar { opacity: 0 !important; }
+  }
+  @keyframes soc-card {
+    0%, 12.5% { opacity: 0; transform: translateX(-14px); }
+    19.5%, 76.0% { opacity: 1; transform: translateX(0); }
+    84.0%, 100% { opacity: 0; transform: translateX(10px); }
+  }
+  @keyframes soc-logo {
+    0%, 12.5% { opacity: 0; transform: scale(0.6) rotate(-8deg); }
+    19.5% { opacity: 1; transform: scale(1) rotate(0deg); }
+    45% { transform: scale(1.06) rotate(2deg); }
+    52%, 76.0% { opacity: 1; transform: scale(1) rotate(0deg); }
+    84.0%, 100% { opacity: 0; transform: scale(0.7); }
+  }
+  .soc-card { animation: soc-card 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+  .soc-logo { animation: soc-logo 12s ease-in-out infinite; }
+</style>
+<rect width="1280" height="250" rx="24" fill="#F2F8F3"/>
+<rect x="20" y="22" width="1240" height="214" rx="18" fill="#D5E5D9" opacity="0.45"/>
+<rect x="18" y="18" width="1244" height="214" rx="18" fill="#FFFFFF" stroke="#D8EBDD" stroke-width="1.5"/>
+<g font-family="Inter, Segoe UI, -apple-system, BlinkMacSystemFont, Arial, sans-serif" fill="#18251B">
+<text x="58" y="72" fill="#237A3C" font-size="24" font-weight="700" letter-spacing="0.4">EMAIL</text>
+<g class="anim soc-card">
+<rect x="58" y="94" width="1164" height="118" rx="14" fill="#F2F8F3" stroke="#D8EBDD" stroke-width="1.25"/>
+<rect x="80" y="115" width="76" height="76" rx="14" fill="#FFFFFF" stroke="#D8EBDD" stroke-width="1.25"/>
+<g class="anim soc-logo"><svg x="98" y="133" width="40" height="40" viewBox="0 0 24 24" aria-hidden="true"><path fill="#237A3C" d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></svg></g>
+<text x="182" y="149" fill="#637367" font-size="19" font-weight="500" >Not configured</text>
+<text x="182" y="177" fill="#637367" font-size="13" font-weight="400" >Add a real link in profile/config.json to enable this card</text>
+<rect x="1086" y="140" width="106" height="26" rx="6" fill="#FFFFFF" stroke="#D8EBDD" stroke-width="1"/>
+<text x="1139" y="157" fill="#637367" font-size="11" font-weight="700" text-anchor="middle" font-family="Cascadia Code, Consolas, Liberation Mono, Menlo, monospace" letter-spacing="0.8">PENDING</text>
+</g></g>
+</svg>

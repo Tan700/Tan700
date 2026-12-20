@@ -1,0 +1,56 @@
+name: Update Profile Cards
+
+on:
+  schedule:
+    # Runs daily at 02:00 UTC (07:30 IST)
+    - cron: '0 2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile-cards
+  cancel-in-progress: false
+
+jobs:
+  update-profile:
+    name: Fetch stats, render SVGs, and validate
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Fetch GitHub statistics
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: npm run fetch:github
+
+      - name: Regenerate SVG cards
+        run: npm run render
+
+      - name: Validate generated assets
+        run: npm run validate
+
+      - name: Commit and push generated changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- profile/cards/ profile/preview.html
+          if git diff --cached --quiet; then
+            echo "No changes in generated SVG cards or preview. Skipping commit."
+            exit 0
+          fi
+          git commit -m "chore: update GitHub profile statistics"
+          git push

@@ -1,0 +1,205 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="244" viewBox="0 0 1280 244" role="img" aria-labelledby="title description">
+<title id="title">Terminal footer</title>
+<desc id="description">Terminal footer card in light theme.</desc>
+<defs>
+  <clipPath id="footer-cmd-clip">
+    <rect x="80" y="114" width="460" height="30"/>
+  </clipPath>
+</defs>
+<style>
+
+  .anim { transform-box: fill-box; transform-origin: center; }
+  @media (prefers-reduced-motion: reduce) {
+    .anim, .sweep-bar { animation: none !important; opacity: 1 !important; transform: none !important; stroke-dashoffset: 0 !important; }
+    .sweep-bar { opacity: 0 !important; }
+  }
+  @keyframes ft-cmd {
+    0%, 1% { opacity: 0; transform: translateX(-280px); }
+    12%, 78% { opacity: 1; transform: translateX(0); }
+    90%, 100% { opacity: 0; transform: translateX(-20px); }
+  }
+  @keyframes ft-done {
+    0%, 22% { opacity: 0; transform: translateY(6px); }
+    27%, 76% { opacity: 1; transform: translateY(0); }
+    88%, 100% { opacity: 0; transform: translateY(4px); }
+  }
+  .ft-cmd { animation: ft-cmd 12s ease-out infinite; }
+  .ft-done { animation: ft-done 12s ease-out infinite; }
+  @keyframes ft-p0 {
+    0%, 6.0% { opacity: 0; transform: scale(0.4); }
+    9.0%, 84.5% { opacity: 1; transform: scale(1); }
+    91.5%, 100% { opacity: 0; transform: scale(0.4); }
+  }
+  .ft-p0 { animation: ft-p0 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+  @keyframes ft-p1 {
+    0%, 6.8% { opacity: 0; transform: scale(0.4); }
+    9.8%, 84.1% { opacity: 1; transform: scale(1); }
+    91.1%, 100% { opacity: 0; transform: scale(0.4); }
+  }
+  .ft-p1 { animation: ft-p1 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+  @keyframes ft-p2 {
+    0%, 7.6% { opacity: 0; transform: scale(0.4); }
+    10.6%, 83.7% { opacity: 1; transform: scale(1); }
+    90.7%, 100% { opacity: 0; transform: scale(0.4); }
+  }
+  .ft-p2 { animation: ft-p2 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+  @keyframes ft-p3 {
+    0%, 8.4% { opacity: 0; transform: scale(0.4); }
+    11.4%, 83.2% { opacity: 1; transform: scale(1); }
+    90.2%, 100% { opacity: 0; transform: scale(0.4); }
+  }
+  .ft-p3 { animation: ft-p3 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+  @keyframes ft-p4 {
+    0%, 9.2% { opacity: 0; transform: scale(0.4); }
+    12.2%, 82.8% { opacity: 1; transform: scale(1); }
+    89.8%, 100% { opacity: 0; transform: scale(0.4); }
+  }
+  .ft-p4 { animation: ft-p4 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+  @keyframes ft-p5 {
+    0%, 10.0% { opacity: 0; transform: scale(0.4); }
+    13.0%, 82.3% { opacity: 1; transform: scale(1); }
+    89.3%, 100% { opacity: 0; transform: scale(0.4); }
+  }
+  .ft-p5 { animation: ft-p5 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+  @keyframes ft-p6 {
+    0%, 10.8% { opacity: 0; transform: scale(0.4); }
+    13.8%, 81.8% { opacity: 1; transform: scale(1); }
+    88.8%, 100% { opacity: 0; transform: scale(0.4); }
+  }
+  .ft-p6 { animation: ft-p6 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+  @keyframes ft-p7 {
+    0%, 11.6% { opacity: 0; transform: scale(0.4); }
+    14.6%, 81.4% { opacity: 1; transform: scale(1); }
+    88.4%, 100% { opacity: 0; transform: scale(0.4); }
+  }
+  .ft-p7 { animation: ft-p7 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+  @keyframes ft-p8 {
+    0%, 12.4% { opacity: 0; transform: scale(0.4); }
+    15.4%, 81.0% { opacity: 1; transform: scale(1); }
+    88.0%, 100% { opacity: 0; transform: scale(0.4); }
+  }
+  .ft-p8 { animation: ft-p8 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+  @keyframes ft-p9 {
+    0%, 13.2% { opacity: 0; transform: scale(0.4); }
+    16.2%, 80.5% { opacity: 1; transform: scale(1); }
+    87.5%, 100% { opacity: 0; transform: scale(0.4); }
+  }
+  .ft-p9 { animation: ft-p9 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+  @keyframes ft-p10 {
+    0%, 14.0% { opacity: 0; transform: scale(0.4); }
+    17.0%, 80.0% { opacity: 1; transform: scale(1); }
+    87.0%, 100% { opacity: 0; transform: scale(0.4); }
+  }
+  .ft-p10 { animation: ft-p10 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+  @keyframes ft-p11 {
+    0%, 14.8% { opacity: 0; transform: scale(0.4); }
+    17.8%, 79.6% { opacity: 1; transform: scale(1); }
+    86.6%, 100% { opacity: 0; transform: scale(0.4); }
+  }
+  .ft-p11 { animation: ft-p11 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+  @keyframes ft-p12 {
+    0%, 15.6% { opacity: 0; transform: scale(0.4); }
+    18.6%, 79.2% { opacity: 1; transform: scale(1); }
+    86.2%, 100% { opacity: 0; transform: scale(0.4); }
+  }
+  .ft-p12 { animation: ft-p12 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+  @keyframes ft-p13 {
+    0%, 16.4% { opacity: 0; transform: scale(0.4); }
+    19.4%, 78.7% { opacity: 1; transform: scale(1); }
+    85.7%, 100% { opacity: 0; transform: scale(0.4); }
+  }
+  .ft-p13 { animation: ft-p13 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+  @keyframes ft-p14 {
+    0%, 17.2% { opacity: 0; transform: scale(0.4); }
+    20.2%, 78.3% { opacity: 1; transform: scale(1); }
+    85.3%, 100% { opacity: 0; transform: scale(0.4); }
+  }
+  .ft-p14 { animation: ft-p14 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+  @keyframes ft-p15 {
+    0%, 18.0% { opacity: 0; transform: scale(0.4); }
+    21.0%, 77.8% { opacity: 1; transform: scale(1); }
+    84.8%, 100% { opacity: 0; transform: scale(0.4); }
+  }
+  .ft-p15 { animation: ft-p15 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+  @keyframes ft-p16 {
+    0%, 18.8% { opacity: 0; transform: scale(0.4); }
+    21.8%, 77.3% { opacity: 1; transform: scale(1); }
+    84.3%, 100% { opacity: 0; transform: scale(0.4); }
+  }
+  .ft-p16 { animation: ft-p16 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+  @keyframes ft-p17 {
+    0%, 19.6% { opacity: 0; transform: scale(0.4); }
+    22.6%, 76.9% { opacity: 1; transform: scale(1); }
+    83.9%, 100% { opacity: 0; transform: scale(0.4); }
+  }
+  .ft-p17 { animation: ft-p17 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+  @keyframes ft-p18 {
+    0%, 20.4% { opacity: 0; transform: scale(0.4); }
+    23.4%, 76.5% { opacity: 1; transform: scale(1); }
+    83.5%, 100% { opacity: 0; transform: scale(0.4); }
+  }
+  .ft-p18 { animation: ft-p18 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+  @keyframes ft-p19 {
+    0%, 21.2% { opacity: 0; transform: scale(0.4); }
+    24.2%, 76.0% { opacity: 1; transform: scale(1); }
+    83.0%, 100% { opacity: 0; transform: scale(0.4); }
+  }
+  .ft-p19 { animation: ft-p19 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+</style>
+<rect width="1280" height="244" rx="24" fill="#F2F8F3"/>
+<rect x="20" y="22" width="1240" height="208" rx="18" fill="#D5E5D9" opacity="0.45"/>
+<rect x="18" y="18" width="1244" height="208" rx="18" fill="#FFFFFF" stroke="#D8EBDD" stroke-width="1.5"/>
+<g font-family="Inter, Segoe UI, -apple-system, BlinkMacSystemFont, Arial, sans-serif" fill="#18251B">
+<text x="58" y="70" fill="#237A3C" font-size="22" font-weight="700" letter-spacing="0.4">TERMINAL</text>
+<rect x="58" y="90" width="1164" height="120" rx="14" fill="#F2F8F3" stroke="#D8EBDD" stroke-width="1.25"/>
+<line x1="58" y1="116" x2="1222" y2="116" stroke="#D8EBDD" stroke-width="1" opacity="0.6"/>
+<circle cx="84" cy="103" r="4" fill="#C5DEC9"/>
+<circle cx="100" cy="103" r="4" fill="#C5DEC9"/>
+<circle cx="116" cy="103" r="4" fill="#237A3C"/>
+<text x="1196" y="107" fill="#637367" font-size="10.5" font-weight="500" text-anchor="end" font-family="Cascadia Code, Consolas, Liberation Mono, Menlo, monospace">bash · main</text>
+<g clip-path="url(#footer-cmd-clip)">
+  <g class="anim ft-cmd"><text x="84" y="140" fill="#237A3C" font-size="16.5" font-weight="600" font-family="Cascadia Code, Consolas, Liberation Mono, Menlo, monospace">$ git push origin main</text></g>
+</g>
+<g class="anim ft-done"><text x="84" y="165" fill="#18251B" font-size="14.5" font-weight="500" font-family="Cascadia Code, Consolas, Liberation Mono, Menlo, monospace">Everything up-to-date</text></g>
+<rect class="anim ft-p0" x="84" y="176" width="10" height="10" rx="3" fill="#CBE7D1"/>
+<rect class="anim ft-p0" x="98" y="176" width="10" height="10" rx="3" fill="#CBE7D1"/>
+<rect class="anim ft-p1" x="112" y="176" width="10" height="10" rx="3" fill="#CBE7D1"/>
+<rect class="anim ft-p1" x="126" y="176" width="10" height="10" rx="3" fill="#CBE7D1"/>
+<rect class="anim ft-p2" x="140" y="176" width="10" height="10" rx="3" fill="#CBE7D1"/>
+<rect class="anim ft-p2" x="154" y="176" width="10" height="10" rx="3" fill="#CBE7D1"/>
+<rect class="anim ft-p3" x="168" y="176" width="10" height="10" rx="3" fill="#CBE7D1"/>
+<rect class="anim ft-p3" x="182" y="176" width="10" height="10" rx="3" fill="#CBE7D1"/>
+<rect class="anim ft-p4" x="196" y="176" width="10" height="10" rx="3" fill="#CBE7D1"/>
+<rect class="anim ft-p4" x="210" y="176" width="10" height="10" rx="3" fill="#CBE7D1"/>
+<rect class="anim ft-p5" x="224" y="176" width="10" height="10" rx="3" fill="#A9D8B5"/>
+<rect class="anim ft-p5" x="238" y="176" width="10" height="10" rx="3" fill="#A9D8B5"/>
+<rect class="anim ft-p6" x="252" y="176" width="10" height="10" rx="3" fill="#A9D8B5"/>
+<rect class="anim ft-p6" x="266" y="176" width="10" height="10" rx="3" fill="#A9D8B5"/>
+<rect class="anim ft-p7" x="280" y="176" width="10" height="10" rx="3" fill="#A9D8B5"/>
+<rect class="anim ft-p7" x="294" y="176" width="10" height="10" rx="3" fill="#A9D8B5"/>
+<rect class="anim ft-p8" x="308" y="176" width="10" height="10" rx="3" fill="#A9D8B5"/>
+<rect class="anim ft-p8" x="322" y="176" width="10" height="10" rx="3" fill="#A9D8B5"/>
+<rect class="anim ft-p9" x="336" y="176" width="10" height="10" rx="3" fill="#A9D8B5"/>
+<rect class="anim ft-p9" x="350" y="176" width="10" height="10" rx="3" fill="#A9D8B5"/>
+<rect class="anim ft-p10" x="364" y="176" width="10" height="10" rx="3" fill="#82C893"/>
+<rect class="anim ft-p10" x="378" y="176" width="10" height="10" rx="3" fill="#82C893"/>
+<rect class="anim ft-p11" x="392" y="176" width="10" height="10" rx="3" fill="#82C893"/>
+<rect class="anim ft-p11" x="406" y="176" width="10" height="10" rx="3" fill="#82C893"/>
+<rect class="anim ft-p12" x="420" y="176" width="10" height="10" rx="3" fill="#82C893"/>
+<rect class="anim ft-p12" x="434" y="176" width="10" height="10" rx="3" fill="#82C893"/>
+<rect class="anim ft-p13" x="448" y="176" width="10" height="10" rx="3" fill="#82C893"/>
+<rect class="anim ft-p13" x="462" y="176" width="10" height="10" rx="3" fill="#82C893"/>
+<rect class="anim ft-p14" x="476" y="176" width="10" height="10" rx="3" fill="#82C893"/>
+<rect class="anim ft-p14" x="490" y="176" width="10" height="10" rx="3" fill="#82C893"/>
+<rect class="anim ft-p15" x="504" y="176" width="10" height="10" rx="3" fill="#82C893"/>
+<rect class="anim ft-p15" x="518" y="176" width="10" height="10" rx="3" fill="#5BB271"/>
+<rect class="anim ft-p16" x="532" y="176" width="10" height="10" rx="3" fill="#5BB271"/>
+<rect class="anim ft-p16" x="546" y="176" width="10" height="10" rx="3" fill="#5BB271"/>
+<rect class="anim ft-p17" x="560" y="176" width="10" height="10" rx="3" fill="#5BB271"/>
+<rect class="anim ft-p17" x="574" y="176" width="10" height="10" rx="3" fill="#5BB271"/>
+<rect class="anim ft-p18" x="588" y="176" width="10" height="10" rx="3" fill="#5BB271"/>
+<rect class="anim ft-p18" x="602" y="176" width="10" height="10" rx="3" fill="#5BB271"/>
+<rect class="anim ft-p19" x="616" y="176" width="10" height="10" rx="3" fill="#5BB271"/>
+<rect class="anim ft-p19" x="630" y="176" width="10" height="10" rx="3" fill="#5BB271"/>
+<text x="1196" y="186" fill="#637367" font-size="11.5" font-weight="500" text-anchor="end" font-family="Cascadia Code, Consolas, Liberation Mono, Menlo, monospace">100% synced</text></g>
+</svg>

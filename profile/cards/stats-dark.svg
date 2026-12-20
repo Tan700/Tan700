@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="370" viewBox="0 0 1280 370" role="img" aria-labelledby="title description">
+<title id="title">GitHub statistics live card</title>
+<desc id="description">GitHub statistics live card card in dark theme.</desc>
+<style>
+
+  .anim { transform-box: fill-box; transform-origin: center; }
+  @media (prefers-reduced-motion: reduce) {
+    .anim, .sweep-bar { animation: none !important; opacity: 1 !important; transform: none !important; stroke-dashoffset: 0 !important; }
+    .sweep-bar { opacity: 0 !important; }
+  }
+  @keyframes sb-r0 {
+    0%, 2.0% { opacity: 0; transform: translateY(-28px); }
+    8.5%, 83.0% { opacity: 1; transform: translateY(0); }
+    91.0%, 100% { opacity: 0; transform: translateY(12px); }
+  }
+  .sb-r0 { animation: sb-r0 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+  @keyframes sb-r1 {
+    0%, 4.1% { opacity: 0; transform: translateY(-28px); }
+    10.6%, 81.6% { opacity: 1; transform: translateY(0); }
+    89.6%, 100% { opacity: 0; transform: translateY(12px); }
+  }
+  .sb-r1 { animation: sb-r1 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+  @keyframes sb-r2 {
+    0%, 6.2% { opacity: 0; transform: translateY(-28px); }
+    12.7%, 80.2% { opacity: 1; transform: translateY(0); }
+    88.2%, 100% { opacity: 0; transform: translateY(12px); }
+  }
+  .sb-r2 { animation: sb-r2 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+  @keyframes sb-r3 {
+    0%, 8.3% { opacity: 0; transform: translateY(-28px); }
+    14.8%, 78.8% { opacity: 1; transform: translateY(0); }
+    86.8%, 100% { opacity: 0; transform: translateY(12px); }
+  }
+  .sb-r3 { animation: sb-r3 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+  @keyframes sb-r4 {
+    0%, 10.4% { opacity: 0; transform: translateY(-28px); }
+    16.9%, 77.4% { opacity: 1; transform: translateY(0); }
+    85.4%, 100% { opacity: 0; transform: translateY(12px); }
+  }
+  .sb-r4 { animation: sb-r4 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+  @keyframes sb-r5 {
+    0%, 12.5% { opacity: 0; transform: translateY(-28px); }
+    19.0%, 76.0% { opacity: 1; transform: translateY(0); }
+    84.0%, 100% { opacity: 0; transform: translateY(12px); }
+  }
+  .sb-r5 { animation: sb-r5 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+  @keyframes sn-0 {
+    0%, 16.0% { opacity: 0; transform: translateY(8px); }
+    21.0%, 78.2% { opacity: 1; transform: translateY(0); }
+    86.2%, 100% { opacity: 0; transform: translateY(4px); }
+  }
+  .sn-0 { animation: sn-0 12s ease-out infinite; }
+  @keyframes sn-1 {
+    0%, 17.3% { opacity: 0; transform: translateY(8px); }
+    22.3%, 77.4% { opacity: 1; transform: translateY(0); }
+    85.4%, 100% { opacity: 0; transform: translateY(4px); }
+  }
+  .sn-1 { animation: sn-1 12s ease-out infinite; }
+  @keyframes sn-2 {
+    0%, 18.6% { opacity: 0; transform: translateY(8px); }
+    23.6%, 76.6% { opacity: 1; transform: translateY(0); }
+    84.6%, 100% { opacity: 0; transform: translateY(4px); }
+  }
+  .sn-2 { animation: sn-2 12s ease-out infinite; }
+  @keyframes sn-3 {
+    0%, 19.9% { opacity: 0; transform: translateY(8px); }
+    24.9%, 75.8% { opacity: 1; transform: translateY(0); }
+    83.8%, 100% { opacity: 0; transform: translateY(4px); }
+  }
+  .sn-3 { animation: sn-3 12s ease-out infinite; }
+  @keyframes sn-4 {
+    0%, 21.2% { opacity: 0; transform: translateY(8px); }
+    26.2%, 75.0% { opacity: 1; transform: translateY(0); }
+    83.0%, 100% { opacity: 0; transform: translateY(4px); }
+  }
+  .sn-4 { animation: sn-4 12s ease-out infinite; }
+</style>
+<rect width="1280" height="370" rx="24" fill="#101A14"/>
+<rect x="20" y="22" width="1240" height="334" rx="18" fill="#080E0A" opacity="0.45"/>
+<rect x="18" y="18" width="1244" height="334" rx="18" fill="#1C2B20" stroke="#285B3A" stroke-width="1.5"/>
+<g font-family="Inter, Segoe UI, -apple-system, BlinkMacSystemFont, Arial, sans-serif" fill="#E8F5EB">
+<text x="58" y="74" fill="#69D98A" font-size="26" font-weight="700" letter-spacing="0.4">GITHUB STATISTICS</text>
+<text x="58" y="100" fill="#A7B8AA" font-size="13.5" font-weight="400" >LIVE DATA · fetched 2026-12-20 · @Tan700</text>
+<rect x="68" y="126" width="208" height="206" rx="14" fill="#101A14" stroke="#285B3A" stroke-width="1.25"/>
+<text x="172" y="156" fill="#E8F5EB" font-size="15.5" font-weight="600" text-anchor="middle">Public repos</text>
+<g class="anim sn-0">
+<text x="172" y="196" fill="#69D98A" font-size="32" font-weight="700" text-anchor="middle">10</text>
+<rect x="142" y="206" width="60" height="17" rx="5" fill="#1C2B20" stroke="#285B3A" stroke-width="1"/>
+<text x="172" y="218" fill="#69D98A" font-size="9.5" font-weight="700" text-anchor="middle" font-family="Cascadia Code, Consolas, Liberation Mono, Menlo, monospace" letter-spacing="0.8">LIVE</text>
+</g>
+<rect class="anim sb-r0" x="136" y="302" width="11" height="11" rx="3" fill="#255A35"/>
+<rect class="anim sb-r1" x="136" y="288" width="11" height="11" rx="3" fill="#2D7042"/>
+<rect class="anim sb-r2" x="136" y="274" width="11" height="11" rx="3" fill="#37864E"/>
+<rect class="anim sb-r0" x="151" y="302" width="11" height="11" rx="3" fill="#2D7042"/>
+<rect class="anim sb-r1" x="151" y="288" width="11" height="11" rx="3" fill="#37864E"/>
+<rect class="anim sb-r2" x="151" y="274" width="11" height="11" rx="3" fill="#46A962"/>
+<rect class="anim sb-r3" x="151" y="260" width="11" height="11" rx="3" fill="#69D98A"/>
+<rect class="anim sb-r0" x="166" y="302" width="11" height="11" rx="3" fill="#37864E"/>
+<rect class="anim sb-r1" x="166" y="288" width="11" height="11" rx="3" fill="#46A962"/>
+<rect class="anim sb-r2" x="166" y="274" width="11" height="11" rx="3" fill="#69D98A"/>
+<rect class="anim sb-r3" x="166" y="260" width="11" height="11" rx="3" fill="#255A35"/>
+<rect class="anim sb-r4" x="166" y="246" width="11" height="11" rx="3" fill="#2D7042"/>
+<rect class="anim sb-r0" x="181" y="302" width="11" height="11" rx="3" fill="#46A962"/>
+<rect class="anim sb-r1" x="181" y="288" width="11" height="11" rx="3" fill="#69D98A"/>
+<rect class="anim sb-r2" x="181" y="274" width="11" height="11" rx="3" fill="#255A35"/>
+<rect class="anim sb-r3" x="181" y="260" width="11" height="11" rx="3" fill="#2D7042"/>
+<rect class="anim sb-r4" x="181" y="246" width="11" height="11" rx="3" fill="#37864E"/>
+<rect class="anim sb-r0" x="196" y="302" width="11" height="11" rx="3" fill="#69D98A"/>
+<rect class="anim sb-r1" x="196" y="288" width="11" height="11" rx="3" fill="#255A35"/>
+<rect class="anim sb-r2" x="196" y="274" width="11" height="11" rx="3" fill="#2D7042"/>
+<rect class="anim sb-r3" x="196" y="260" width="11" height="11" rx="3" fill="#37864E"/>
+<rect class="anim sb-r4" x="196" y="246" width="11" height="11" rx="3" fill="#46A962"/>
+<rect x="302" y="126" width="208" height="206" rx="14" fill="#101A14" stroke="#285B3A" stroke-width="1.25"/>
+<text x="406" y="156" fill="#E8F5EB" font-size="15.5" font-weight="600" text-anchor="middle">Stars</text>
+<g class="anim sn-1">
+<text x="406" y="196" fill="#69D98A" font-size="32" font-weight="700" text-anchor="middle">1</text>
+<rect x="376" y="206" width="60" height="17" rx="5" fill="#1C2B20" stroke="#285B3A" stroke-width="1"/>
+<text x="406" y="218" fill="#69D98A" font-size="9.5" font-weight="700" text-anchor="middle" font-family="Cascadia Code, Consolas, Liberation Mono, Menlo, monospace" letter-spacing="0.8">LIVE</text>
+</g>
+<rect class="anim sb-r0" x="370" y="302" width="11" height="11" rx="3" fill="#2D7042"/>
+<rect class="anim sb-r0" x="385" y="302" width="11" height="11" rx="3" fill="#37864E"/>
+<rect class="anim sb-r0" x="400" y="302" width="11" height="11" rx="3" fill="#46A962"/>
+<rect class="anim sb-r0" x="415" y="302" width="11" height="11" rx="3" fill="#69D98A"/>
+<rect class="anim sb-r1" x="415" y="288" width="11" height="11" rx="3" fill="#255A35"/>
+<rect class="anim sb-r0" x="430" y="302" width="11" height="11" rx="3" fill="#255A35"/>
+<rect class="anim sb-r1" x="430" y="288" width="11" height="11" rx="3" fill="#2D7042"/>
+<rect x="536" y="126" width="208" height="206" rx="14" fill="#101A14" stroke="#285B3A" stroke-width="1.25"/>
+<text x="640" y="156" fill="#E8F5EB" font-size="15.5" font-weight="600" text-anchor="middle">Forks</text>
+<g class="anim sn-2">
+<text x="640" y="196" fill="#69D98A" font-size="32" font-weight="700" text-anchor="middle">0</text>
+<rect x="610" y="206" width="60" height="17" rx="5" fill="#1C2B20" stroke="#285B3A" stroke-width="1"/>
+<text x="640" y="218" fill="#69D98A" font-size="9.5" font-weight="700" text-anchor="middle" font-family="Cascadia Code, Consolas, Liberation Mono, Menlo, monospace" letter-spacing="0.8">LIVE</text>
+</g>
+<rect class="anim sb-r0" x="604" y="302" width="11" height="11" rx="3" fill="#37864E"/>
+<rect class="anim sb-r0" x="619" y="302" width="11" height="11" rx="3" fill="#46A962"/>
+<rect class="anim sb-r0" x="634" y="302" width="11" height="11" rx="3" fill="#69D98A"/>
+<rect class="anim sb-r0" x="649" y="302" width="11" height="11" rx="3" fill="#255A35"/>
+<rect class="anim sb-r0" x="664" y="302" width="11" height="11" rx="3" fill="#2D7042"/>
+<rect x="770" y="126" width="208" height="206" rx="14" fill="#101A14" stroke="#285B3A" stroke-width="1.25"/>
+<text x="874" y="156" fill="#E8F5EB" font-size="15.5" font-weight="600" text-anchor="middle">Authored PRs</text>
+<g class="anim sn-3">
+<text x="874" y="196" fill="#69D98A" font-size="32" font-weight="700" text-anchor="middle">8</text>
+<rect x="844" y="206" width="60" height="17" rx="5" fill="#1C2B20" stroke="#285B3A" stroke-width="1"/>
+<text x="874" y="218" fill="#69D98A" font-size="9.5" font-weight="700" text-anchor="middle" font-family="Cascadia Code, Consolas, Liberation Mono, Menlo, monospace" letter-spacing="0.8">LIVE</text>
+</g>
+<rect class="anim sb-r0" x="838" y="302" width="11" height="11" rx="3" fill="#46A962"/>
+<rect class="anim sb-r1" x="838" y="288" width="11" height="11" rx="3" fill="#69D98A"/>
+<rect class="anim sb-r0" x="853" y="302" width="11" height="11" rx="3" fill="#69D98A"/>
+<rect class="anim sb-r1" x="853" y="288" width="11" height="11" rx="3" fill="#255A35"/>
+<rect class="anim sb-r2" x="853" y="274" width="11" height="11" rx="3" fill="#2D7042"/>
+<rect class="anim sb-r0" x="868" y="302" width="11" height="11" rx="3" fill="#255A35"/>
+<rect class="anim sb-r1" x="868" y="288" width="11" height="11" rx="3" fill="#2D7042"/>
+<rect class="anim sb-r2" x="868" y="274" width="11" height="11" rx="3" fill="#37864E"/>
+<rect class="anim sb-r3" x="868" y="260" width="11" height="11" rx="3" fill="#46A962"/>
+<rect class="anim sb-r0" x="883" y="302" width="11" height="11" rx="3" fill="#2D7042"/>
+<rect class="anim sb-r1" x="883" y="288" width="11" height="11" rx="3" fill="#37864E"/>
+<rect class="anim sb-r2" x="883" y="274" width="11" height="11" rx="3" fill="#46A962"/>
+<rect class="anim sb-r3" x="883" y="260" width="11" height="11" rx="3" fill="#69D98A"/>
+<rect class="anim sb-r4" x="883" y="246" width="11" height="11" rx="3" fill="#255A35"/>
+<rect class="anim sb-r0" x="898" y="302" width="11" height="11" rx="3" fill="#37864E"/>
+<rect class="anim sb-r1" x="898" y="288" width="11" height="11" rx="3" fill="#46A962"/>
+<rect class="anim sb-r2" x="898" y="274" width="11" height="11" rx="3" fill="#69D98A"/>
+<rect class="anim sb-r3" x="898" y="260" width="11" height="11" rx="3" fill="#255A35"/>
+<rect class="anim sb-r4" x="898" y="246" width="11" height="11" rx="3" fill="#2D7042"/>
+<rect x="1004" y="126" width="208" height="206" rx="14" fill="#101A14" stroke="#285B3A" stroke-width="1.25"/>
+<text x="1108" y="156" fill="#E8F5EB" font-size="15.5" font-weight="600" text-anchor="middle">Authored issues</text>
+<g class="anim sn-4">
+<text x="1108" y="196" fill="#69D98A" font-size="32" font-weight="700" text-anchor="middle">0</text>
+<rect x="1078" y="206" width="60" height="17" rx="5" fill="#1C2B20" stroke="#285B3A" stroke-width="1"/>
+<text x="1108" y="218" fill="#69D98A" font-size="9.5" font-weight="700" text-anchor="middle" font-family="Cascadia Code, Consolas, Liberation Mono, Menlo, monospace" letter-spacing="0.8">LIVE</text>
+</g>
+<rect class="anim sb-r0" x="1072" y="302" width="11" height="11" rx="3" fill="#69D98A"/>
+<rect class="anim sb-r0" x="1087" y="302" width="11" height="11" rx="3" fill="#255A35"/>
+<rect class="anim sb-r0" x="1102" y="302" width="11" height="11" rx="3" fill="#2D7042"/>
+<rect class="anim sb-r0" x="1117" y="302" width="11" height="11" rx="3" fill="#37864E"/>
+<rect class="anim sb-r0" x="1132" y="302" width="11" height="11" rx="3" fill="#46A962"/></g>
+</svg>

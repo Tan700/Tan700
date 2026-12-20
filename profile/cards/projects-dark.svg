@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="510" viewBox="0 0 1280 510" role="img" aria-labelledby="title description">
+<title id="title">Featured projects</title>
+<desc id="description">Featured projects card in dark theme.</desc>
+<style>
+
+  .anim { transform-box: fill-box; transform-origin: center; }
+  @media (prefers-reduced-motion: reduce) {
+    .anim, .sweep-bar { animation: none !important; opacity: 1 !important; transform: none !important; stroke-dashoffset: 0 !important; }
+    .sweep-bar { opacity: 0 !important; }
+  }
+  @keyframes pr-0 {
+    0%, 2.0% { opacity: 0; transform: translateY(16px) scale(0.96); }
+    8.5%, 82.0% { opacity: 1; transform: translateY(0) scale(1); }
+    90.0%, 100% { opacity: 0; transform: translateY(10px) scale(0.97); }
+  }
+  .pr-0 { animation: pr-0 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+  @keyframes pr-1 {
+    0%, 6.5% { opacity: 0; transform: translateY(16px) scale(0.96); }
+    13.0%, 80.0% { opacity: 1; transform: translateY(0) scale(1); }
+    88.0%, 100% { opacity: 0; transform: translateY(10px) scale(0.97); }
+  }
+  .pr-1 { animation: pr-1 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+  @keyframes pr-2 {
+    0%, 11.0% { opacity: 0; transform: translateY(16px) scale(0.96); }
+    17.5%, 78.0% { opacity: 1; transform: translateY(0) scale(1); }
+    86.0%, 100% { opacity: 0; transform: translateY(10px) scale(0.97); }
+  }
+  .pr-2 { animation: pr-2 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+  @keyframes pr-3 {
+    0%, 15.5% { opacity: 0; transform: translateY(16px) scale(0.96); }
+    22.0%, 76.0% { opacity: 1; transform: translateY(0) scale(1); }
+    84.0%, 100% { opacity: 0; transform: translateY(10px) scale(0.97); }
+  }
+  .pr-3 { animation: pr-3 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+</style>
+<rect width="1280" height="510" rx="24" fill="#101A14"/>
+<rect x="20" y="22" width="1240" height="474" rx="18" fill="#080E0A" opacity="0.45"/>
+<rect x="18" y="18" width="1244" height="474" rx="18" fill="#1C2B20" stroke="#285B3A" stroke-width="1.5"/>
+<g font-family="Inter, Segoe UI, -apple-system, BlinkMacSystemFont, Arial, sans-serif" fill="#E8F5EB">
+<text x="58" y="74" fill="#69D98A" font-size="26" font-weight="700" letter-spacing="0.4">FEATURED PROJECTS</text>
+<text x="58" y="100" fill="#A7B8AA" font-size="13.5" font-weight="400" >Four cards from profile/config.json · placeholder links are disabled</text>
+<g class="anim pr-0">
+<rect x="62" y="130" width="566" height="160" rx="14" fill="#101A14" stroke="#285B3A" stroke-width="1.25"/>
+<rect x="86" y="130" width="56" height="3" rx="2" fill="#37A65A"/>
+<rect x="598" y="148" width="10" height="10" rx="3" fill="#37A65A"/>
+<text x="86" y="166" fill="#69D98A" font-size="19" font-weight="700" >AgriSense AI</text>
+<text x="86" y="193" fill="#E8F5EB" font-size="13.5" font-weight="400" >AI-powered agriculture and crop disease intelligence mobile</text>
+<text x="86" y="212" fill="#E8F5EB" font-size="13.5" font-weight="400" >application.</text>
+<text x="86" y="239" fill="#A7B8AA" font-size="12" font-weight="600" >Language: React Native</text>
+<rect x="86" y="252" width="106" height="22" rx="6" fill="#1C2B20" stroke="#285B3A" stroke-width="1"/>
+<text x="139" y="267" fill="#69D98A" font-size="11" font-weight="600" text-anchor="middle">AI</text>
+<rect x="202" y="252" width="106" height="22" rx="6" fill="#1C2B20" stroke="#285B3A" stroke-width="1"/>
+<text x="255" y="267" fill="#69D98A" font-size="11" font-weight="600" text-anchor="middle">React Native</text>
+<rect x="318" y="252" width="106" height="22" rx="6" fill="#1C2B20" stroke="#285B3A" stroke-width="1"/>
+<text x="371" y="267" fill="#69D98A" font-size="11" font-weight="600" text-anchor="middle">Supabase</text>
+<text x="606" y="268" fill="#A7B8AA" font-size="11" font-weight="500" text-anchor="end">Repository link needs configuration</text>
+</g>
+<g class="anim pr-1">
+<rect x="652" y="130" width="566" height="160" rx="14" fill="#101A14" stroke="#285B3A" stroke-width="1.25"/>
+<rect x="676" y="130" width="56" height="3" rx="2" fill="#37A65A"/>
+<rect x="1188" y="148" width="10" height="10" rx="3" fill="#37A65A"/>
+<text x="676" y="166" fill="#69D98A" font-size="19" font-weight="700" >Waste Setu</text>
+<text x="676" y="193" fill="#E8F5EB" font-size="13.5" font-weight="400" >Circular economy marketplace connecting waste generators,</text>
+<text x="676" y="212" fill="#E8F5EB" font-size="13.5" font-weight="400" >collectors and recyclers.</text>
+<text x="676" y="239" fill="#A7B8AA" font-size="12" font-weight="600" >Language: Node.js</text>
+<rect x="676" y="252" width="106" height="22" rx="6" fill="#1C2B20" stroke="#285B3A" stroke-width="1"/>
+<text x="729" y="267" fill="#69D98A" font-size="11" font-weight="600" text-anchor="middle">Node.js</text>
+<rect x="792" y="252" width="106" height="22" rx="6" fill="#1C2B20" stroke="#285B3A" stroke-width="1"/>
+<text x="845" y="267" fill="#69D98A" font-size="11" font-weight="600" text-anchor="middle">Marketplace</text>
+<rect x="908" y="252" width="106" height="22" rx="6" fill="#1C2B20" stroke="#285B3A" stroke-width="1"/>
+<text x="961" y="267" fill="#69D98A" font-size="11" font-weight="600" text-anchor="middle">Sustainability</text>
+<text x="1196" y="268" fill="#A7B8AA" font-size="11" font-weight="500" text-anchor="end">Repository link needs configuration</text>
+</g>
+<g class="anim pr-2">
+<rect x="62" y="310" width="566" height="160" rx="14" fill="#101A14" stroke="#285B3A" stroke-width="1.25"/>
+<rect x="86" y="310" width="56" height="3" rx="2" fill="#37A65A"/>
+<rect x="598" y="328" width="10" height="10" rx="3" fill="#37A65A"/>
+<text x="86" y="346" fill="#69D98A" font-size="19" font-weight="700" >API Guardian</text>
+<text x="86" y="373" fill="#E8F5EB" font-size="13.5" font-weight="400" >API monitoring and security management project.</text>
+<text x="86" y="392" fill="#E8F5EB" font-size="13.5" font-weight="400" ></text>
+<text x="86" y="419" fill="#A7B8AA" font-size="12" font-weight="600" >Language: Node.js</text>
+<rect x="86" y="432" width="106" height="22" rx="6" fill="#1C2B20" stroke="#285B3A" stroke-width="1"/>
+<text x="139" y="447" fill="#69D98A" font-size="11" font-weight="600" text-anchor="middle">Node.js</text>
+<rect x="202" y="432" width="106" height="22" rx="6" fill="#1C2B20" stroke="#285B3A" stroke-width="1"/>
+<text x="255" y="447" fill="#69D98A" font-size="11" font-weight="600" text-anchor="middle">Express</text>
+<rect x="318" y="432" width="106" height="22" rx="6" fill="#1C2B20" stroke="#285B3A" stroke-width="1"/>
+<text x="371" y="447" fill="#69D98A" font-size="11" font-weight="600" text-anchor="middle">MySQL</text>
+<text x="606" y="448" fill="#A7B8AA" font-size="11" font-weight="500" text-anchor="end">Repository link needs configuration</text>
+</g>
+<g class="anim pr-3">
+<rect x="652" y="310" width="566" height="160" rx="14" fill="#101A14" stroke="#285B3A" stroke-width="1.25"/>
+<rect x="676" y="310" width="56" height="3" rx="2" fill="#37A65A"/>
+<rect x="1188" y="328" width="10" height="10" rx="3" fill="#37A65A"/>
+<text x="676" y="346" fill="#69D98A" font-size="19" font-weight="700" >Project 4 needs configuration</text>
+<text x="676" y="373" fill="#E8F5EB" font-size="13.5" font-weight="400" >Add project details in profile/config.json.</text>
+<text x="676" y="392" fill="#E8F5EB" font-size="13.5" font-weight="400" ></text>
+<text x="676" y="419" fill="#A7B8AA" font-size="12" font-weight="600" >Language: Not specified</text>
+
+<text x="1196" y="448" fill="#A7B8AA" font-size="11" font-weight="500" text-anchor="end">Repository link needs configuration</text>
+</g></g>
+</svg>
